@@ -1,0 +1,19 @@
+project_id = "vexoril-ai"
+
+[functions.chat]
+verify_jwt = true
+
+[functions.models]
+verify_jwt = true
+
+[functions.create-payment]
+verify_jwt = true
+
+[functions.payment-webhook]
+verify_jwt = false
+
+[functions.generate-image]
+verify_jwt = true
+
+[functions.edit-image]
+verify_jwt = true

@@ -1,0 +1,29 @@
+{
+  "projectId": "73522060",
+  "functions": {
+    "chat": {
+      "hasChanged": false,
+      "hash": "1415763063b8ab2551ec35906ca328bea7a862069ac69b27e6448a83813dcb66"
+    },
+    "create-payment": {
+      "hasChanged": false,
+      "hash": "bbe918d7cbabbd6c4ee257868ce3e6a8e5a6e2c9e017cc4e0c0cab14eff801b7"
+    },
+    "edit-image": {
+      "hasChanged": false,
+      "hash": "5f4354f5fbdb6d464e0e1faa16e9cdaf780f993b49b800f361676269b18fe5d6"
+    },
+    "generate-image": {
+      "hasChanged": false,
+      "hash": "79de40b394ba3e5af4bcd21da37811199d0e583bde12d764995a7c246f1d9802"
+    },
+    "models": {
+      "hasChanged": false,
+      "hash": "8a9456ae4af2796f988cb511fa17bfbcee77745a719635ef4a626a4fb798237c"
+    },
+    "payment-webhook": {
+      "hasChanged": false,
+      "hash": "ff1c1000ce98fffecb49308063214ba8039ef773f31f36a3d544f4bdfc1ab057"
+    }
+  }
+}

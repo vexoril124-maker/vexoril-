@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-ink-975 text-ink-100 font-body antialiased;
+  }
+  ::selection {
+    @apply bg-accent-500/40 text-white;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply border border-white/10 bg-white/[0.04] backdrop-blur-xl;
+  }
+  .glass-strong {
+    @apply border border-white/10 bg-ink-950/70 backdrop-blur-2xl;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-accent-600 to-primary-600 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:shadow-glow-accent hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-medium text-ink-300 transition-colors duration-200 hover:bg-white/5 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/30;
+  }
+  .input-dark {
+    @apply w-full rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-ink-500 focus:border-accent-400/60 focus:outline-none focus:ring-2 focus:ring-accent-500/30;
+  }
+  .aurora {
+    background:
+      radial-gradient(60% 50% at 15% 10%, rgba(138, 60, 255, 0.16) 0%, transparent 60%),
+      radial-gradient(50% 45% at 85% 15%, rgba(58, 92, 255, 0.14) 0%, transparent 60%),
+      radial-gradient(45% 40% at 50% 90%, rgba(138, 60, 255, 0.08) 0%, transparent 60%);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Markdown content */
+.md-body {
+  @apply leading-relaxed;
+}
+.md-body p {
+  @apply mb-3 last:mb-0;
+}
+.md-body h1,
+.md-body h2,
+.md-body h3,
+.md-body h4 {
+  @apply mb-2 mt-4 font-display font-semibold text-white first:mt-0;
+}
+.md-body h1 {
+  @apply text-xl;
+}
+.md-body h2 {
+  @apply text-lg;
+}
+.md-body h3 {
+  @apply text-base;
+}
+.md-body ul {
+  @apply mb-3 list-disc pl-6;
+}
+.md-body ol {
+  @apply mb-3 list-decimal pl-6;
+}
+.md-body li {
+  @apply mb-1;
+}
+.md-body a {
+  @apply text-primary-300 underline decoration-primary-400/50 underline-offset-2 hover:text-primary-200;
+}
+.md-body blockquote {
+  @apply mb-3 border-l-2 border-accent-500/50 pl-4 italic text-ink-300;
+}
+.md-body code:not(pre code) {
+  @apply rounded-md bg-white/10 px-1.5 py-0.5 font-mono text-[0.85em] text-accent-200;
+}
+.md-body pre {
+  @apply mb-3 overflow-x-auto rounded-xl border border-white/10 bg-ink-975/90 p-4 text-sm;
+}
+.md-body pre code {
+  @apply font-mono text-[0.85em] leading-relaxed;
+}
+.md-body table {
+  @apply mb-3 w-full border-collapse text-sm;
+}
+.md-body th {
+  @apply border border-white/10 bg-white/5 px-3 py-2 text-left font-semibold;
+}
+.md-body td {
+  @apply border border-white/10 px-3 py-2;
+}
+.md-body hr {
+  @apply my-4 border-white/10;
+}
